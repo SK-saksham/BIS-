@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Large dataset and indices (commented out to include in "whole system" commit)
+# dataset.pdf
+# faiss_*.bin
+# meta_*.pkl
+
+# Local dev environment
+.venv/
+env/
+venv/
+ENV/

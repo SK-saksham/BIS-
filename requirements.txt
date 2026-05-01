@@ -1,0 +1,10 @@
+PyMuPDF
+sentence-transformers
+faiss-cpu
+ollama
+pydantic
+tqdm
+rank_bm25
+streamlit
+thefuzz
+python-Levenshtein

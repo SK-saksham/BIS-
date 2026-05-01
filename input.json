@@ -1,0 +1,22 @@
+[
+    {
+        "id": "req_001",
+        "description": "I need to find the correct standard for testing the compressive strength of Ordinary Portland Cement (OPC) 43 grade."
+    },
+    {
+        "id": "req_002",
+        "description": "Standard specifications for high-strength deformed steel bars used for concrete reinforcement."
+    },
+    {
+        "id": "req_003",
+        "description": "Requirements for coarse and fine aggregates from natural sources for concrete."
+    },
+    {
+        "id": "req_004",
+        "description": "What are the guidelines for the design and construction of reinforced concrete structures?"
+    },
+    {
+        "id": "req_005",
+        "description": "Specifications for fly ash for use as a pozzolana in cement mortar and concrete."
+    }
+]

@@ -1,0 +1,8 @@
+[
+    {
+        "id": "user_query_1",
+        "retrieved_standards": [],
+        "rationale": "System Error during generation: model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details (status code: 500)",
+        "latency_seconds": 192.01
+    }
+]
